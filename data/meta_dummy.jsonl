@@ -1,0 +1,16 @@
+{"question_id": 0, "source": "gsm8k", "k": 20, "labels": [2, 0, 0, 2, 2, 2, 2, 1, 1, 1, 0, 0, 0, 0, 0, 2, 2, 0, 0, 1], "baseline_correct": false}
+{"question_id": 1, "source": "gpqa", "k": 20, "labels": [0, 0, 0, 2, 2, 0, 0, 2, 1, 2, 1, 2, 1, 0, 1, 2, 2, 2, 0, 1], "baseline_correct": true}
+{"question_id": 2, "source": "gsm8k", "k": 20, "labels": [1, 2, 1, 1, 1, 0, 2, 0, 0, 1, 0, 2, 2, 0, 2, 0, 1, 1, 0, 2], "baseline_correct": true}
+{"question_id": 3, "source": "gpqa", "k": 20, "labels": [2, 1, 2, 1, 1, 1, 0, 1, 0, 2, 1, 1, 0, 2, 0, 0, 0, 1, 0, 0], "baseline_correct": false}
+{"question_id": 4, "source": "gsm8k", "k": 20, "labels": [1, 1, 1, 0, 1, 1, 1, 2, 2, 2, 2, 0, 1, 0, 2, 1, 2, 2, 0, 1], "baseline_correct": true}
+{"question_id": 5, "source": "gpqa", "k": 20, "labels": [0, 1, 2, 0, 1, 2, 2, 0, 2, 2, 1, 1, 0, 2, 2, 0, 2, 2, 1, 2], "baseline_correct": true}
+{"question_id": 6, "source": "gsm8k", "k": 20, "labels": [0, 0, 2, 1, 2, 2, 2, 0, 2, 1, 1, 0, 2, 0, 2, 1, 0, 1, 0, 0], "baseline_correct": false}
+{"question_id": 7, "source": "gpqa", "k": 20, "labels": [2, 2, 0, 0, 2, 1, 2, 0, 2, 0, 1, 1, 0, 0, 1, 1, 2, 0, 0, 2], "baseline_correct": true}
+{"question_id": 8, "source": "gsm8k", "k": 20, "labels": [1, 2, 2, 1, 0, 0, 1, 1, 1, 1, 2, 0, 2, 1, 1, 1, 2, 1, 1, 1], "baseline_correct": true}
+{"question_id": 9, "source": "gpqa", "k": 20, "labels": [2, 2, 2, 2, 0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0], "baseline_correct": false}
+{"question_id": 10, "source": "gsm8k", "k": 20, "labels": [2, 1, 2, 2, 2, 2, 0, 0, 2, 2, 1, 2, 0, 0, 1, 0, 2, 0, 2, 2], "baseline_correct": true}
+{"question_id": 11, "source": "gpqa", "k": 20, "labels": [0, 1, 1, 2, 0, 2, 1, 2, 0, 1, 2, 1, 1, 2, 0, 1, 0, 2, 1, 0], "baseline_correct": true}
+{"question_id": 12, "source": "gsm8k", "k": 20, "labels": [0, 2, 2, 0, 0, 0, 0, 2, 2, 0, 0, 2, 0, 1, 2, 1, 2, 1, 1, 0], "baseline_correct": false}
+{"question_id": 13, "source": "gpqa", "k": 20, "labels": [2, 0, 0, 2, 0, 2, 2, 0, 2, 2, 0, 2, 2, 1, 0, 2, 0, 0, 2, 2], "baseline_correct": true}
+{"question_id": 14, "source": "gsm8k", "k": 20, "labels": [2, 1, 2, 1, 0, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 2, 1, 2, 1, 2], "baseline_correct": true}
+{"question_id": 15, "source": "gpqa", "k": 20, "labels": [0, 1, 0, 2, 2, 1, 0, 0, 2, 1, 2, 0, 1, 1, 0, 1, 2, 0, 1, 1], "baseline_correct": false}
